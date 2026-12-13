@@ -29,7 +29,6 @@ MoneyWise is a responsive, browser-based personal finance tracker built for stud
 ---
 
 ## Screenshots
-> *(Upload `desktop.png` and `mobile.png` to your repository to display them below)*
 
 ![MoneyWise Dashboard](desktop.png)
 
