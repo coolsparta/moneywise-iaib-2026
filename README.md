@@ -41,7 +41,7 @@ Per IAIB 2026 guidelines, all tools and libraries used to build and deploy this 
 * **Frontend Framework:** React, TypeScript
 * **Styling & Icons:** Tailwind CSS, Lucide React
 * **Charts:** Recharts
-* **Build Tool & Hosting:** Vite, [Vercel / Netlify — replace with whichever you used]
+* **Build Tool & Hosting:** Vite, Vercel
 
 ---
 
