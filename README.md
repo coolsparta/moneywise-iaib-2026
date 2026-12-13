@@ -5,7 +5,7 @@
 MoneyWise is a responsive, browser-based personal finance tracker built for students to record pocket money received and daily expenses, visualize spending across categories, and plan daily savings toward a target goal date—with zero login required and full browser persistence.
 
 ## Submission Links
-* **Live App URL:** [Paste your live Vercel / Netlify link here]
+* **Live App URL:** https://moneywise-iaib-2026.vercel.app/
 * **Demo Video (Unlisted):** [Paste your YouTube / Google Drive video link here]
 
 ---
