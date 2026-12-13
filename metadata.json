@@ -1,0 +1,6 @@
+{
+  "name": "MoneyWise — Pocket Money and Savings Tracker",
+  "description": "A mobile-first pocket money, expense, and savings goal tracker designed for Indian students with smart alerts and local browser persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
